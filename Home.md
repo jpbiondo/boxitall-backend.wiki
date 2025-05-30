@@ -13,6 +13,7 @@ classDiagram
     
 
     OrdenCompra "1" --> "1..*" OrdenCompraArticulo
+    OrdenCompra "*" --> "1" Proveedor
     OrdenCompra "*" --> "1" EstadoOrdenCompra
     OrdenCompraArticulo "*" --> Articulo
     
